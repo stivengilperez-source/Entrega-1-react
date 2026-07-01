@@ -1,0 +1,38 @@
+export const obras = [
+  {
+    id: 1,
+    titulo: 'Noche Estrellada',
+    autor: 'Van Gogh',
+    imagen: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/%22La_noche_estrellada%22_de_Van_gogh.jpg/250px-%22La_noche_estrellada%22_de_Van_gogh.jpg',
+    anio: 1889,
+    tecnica: 'Óleo sobre lienzo',
+    descripcion: 'Una vista nocturna vibrante que expresa movimiento, emoción y una atmósfera onírica.',
+  },
+  {
+    id: 2,
+    titulo: 'La persistencia',
+    autor: 'Dalí',
+    imagen: 'https://historia-arte.com/_/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpbSI6WyJcL2FydHdvcmtcL2ltYWdlRmlsZVwvbnljLTItMjY4LmpwZyIsInJlc2l6ZSwxNTAwfGZvcm1hdCx3ZWJwIl19.QS0RudqedbRUixY0Z0mD5kka__rAwLVT2U4XTH-dgFk.webp',
+    anio: 1931,
+    tecnica: 'Óleo sobre lienzo',
+    descripcion: 'Obra surrealista emblemática con relojes derretidos y una composición de fuerte simbolismo.',
+  },
+  {
+    id: 3,
+    titulo: 'El Grito',
+    autor: 'Edvard Munch',
+    imagen: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/The_Scream.jpg/960px-The_Scream.jpg',
+    anio: 1893,
+    tecnica: 'Tempera y pastel sobre cartón',
+    descripcion: 'Representa la angustia existencial con una figura central rodeada de un paisaje inquietante.',
+  },
+  {
+    id: 4,
+    titulo: 'Guernica',
+    autor: 'Picasso',
+    imagen: 'https://artenet.es/media/reviews/photos/original/5a/52/02/5258-guernica-en-color-51-1449875319.jpg',
+    anio: 1937,
+    tecnica: 'Óleo sobre lienzo',
+    descripcion: 'Una respuesta visual al bombardeo de Guernica, cargada de drama y denuncia política.',
+  },
+];
